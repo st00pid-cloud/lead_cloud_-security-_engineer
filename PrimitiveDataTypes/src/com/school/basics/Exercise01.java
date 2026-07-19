@@ -1,7 +1,7 @@
 package com.school.basics;
 
 public class Exercise01 {
-    public static void main(String[] args) {
+    public static void main(String[]args) {
 
         byte myByte = 120;
         short myShort = 30000;

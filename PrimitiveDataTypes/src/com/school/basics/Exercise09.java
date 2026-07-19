@@ -6,7 +6,7 @@ public class Exercise09 {
     static final char PASSING_GRADE = 'C';
     static final String SCHOOL_MOTTO = "Learn. Grow. Succeed.";
 
-    static void main(String[]args){
+    public static void main(String[]args){
         double radius = 5.0;
         float radius_result = (float)PI * ((int)radius * (int)radius);
 

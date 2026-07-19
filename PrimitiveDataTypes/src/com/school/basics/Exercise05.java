@@ -6,7 +6,7 @@ public class Exercise05 {
     static double tuitionFee = 45000.50;
     static boolean isOpen = true;
 
-    static void main(String[]arg){
+    public static void main(String[]arg){
 
         System.out.println("School: " + schoolName);
         System.out.println("Founded: " + foundedYear);

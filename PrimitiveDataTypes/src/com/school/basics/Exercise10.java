@@ -34,6 +34,7 @@ public class Exercise10 {
         System.out.println("English: " + englishGrade + "\n" );
         //average-grade
         System.out.printf("Average: " + "%.2f", average);
+        System.out.println(" ");
         System.out.println("Grade: " + finalGrade );
         System.out.println("Passed: " + passed);
         System.out.println("=============================");
